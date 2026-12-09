@@ -1,0 +1,12 @@
+{
+  "appId": "com.omar.nooraliman",
+  "appName": "نور الإيمان",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#064E3B",
+      "sound": "adhan.mp3"
+    }
+  }
+}
