@@ -1,6 +1,7 @@
 {
   "name": "نور - الرفيق الإسلامي الشامل",
   "short_name": "نور",
+  "description": "تطبيق إسلامي شامل لمواقيت الصلاة والأذان والقرآن الكريم والأذكار",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#064E3B",
@@ -9,8 +10,8 @@
     {
       "src": "https://flaticon.com",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
-
