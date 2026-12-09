@@ -26,17 +26,11 @@ jobs:
           mkdir -p www
           cp index.html manifest.json icon.png.png www/ 2>/dev/null || true
 
-      - name: Install Capacitor & Download Adhan Voices
+      - name: Install Capacitor & Build Android
         run: |
           npm install
           npx cap add android
           mkdir -p android/app/src/main/res/raw
-                curl -L "https://islamcan.com" -o android/app/src/main/res/raw/makkah.mp3
-       curl -L "https://islamcan.com" -o android/app/src/main/res/raw/madinah.mp3
-       curl -L "https://islamcan.com" -o android/app/src/main/res/raw/alafasy.mp3
-       curl -L "https://islamcan.com" -o android/app/src/main/res/raw/dosari.mp3
-       curl -L "https://islamcan.com" -o android/app/src/main/res/raw/qatami.mp3
-
           npx cap sync android
           cd android && chmod +x gradlew && ./gradlew assembleDebug
 
