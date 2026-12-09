@@ -31,6 +31,7 @@ jobs:
           npm install
           npx cap add android
           mkdir -p android/app/src/main/res/raw
+          for f in *.mp3; do cp "$f" "android/app/src/main/res/raw/${f%%.*}.mp3"; done
           npx cap sync android
           cd android && chmod +x gradlew && ./gradlew assembleDebug
 
