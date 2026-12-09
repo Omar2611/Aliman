@@ -1,1 +1,16 @@
+{
+  "name": "نور - الرفيق الإسلامي الشامل",
+  "short_name": "نور",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#064E3B",
+  "theme_color": "#064E3B",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
 
